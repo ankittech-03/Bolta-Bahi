@@ -75,16 +75,7 @@ Instead of navigating complex accounting software or typing on small keyboards, 
 └── .env.example                     # Environment variable template
 ```
 
----
-/tts` | Generates WAV audio confirmation using `gemini-3.8-flash-lite-tts` (`4.5s` timeout guard with browser speech fallback). |
 
----
-
-## Running Locally
-
-1. **Install dependencies**
-   ```bash
-   npm install
 
 ## Demo Walkthrough Tips
 
