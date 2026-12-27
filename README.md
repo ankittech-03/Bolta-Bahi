@@ -76,13 +76,7 @@ Instead of navigating complex accounting software or typing on small keyboards, 
 ```
 
 ---
-
-## API Endpoints
-
-| Method | Endpoint | Description |
-| :--- | :--- | :--- |
-| `POST` | `/api/parse-job` | Sends spoken/typed transcript, UI language, active trade, and known customers to `gemini-3.1-flash-lite` and returns structured job card JSON (`7.5s` timeout guard). |
-| `POST` | `/api/tts` | Generates WAV audio confirmation using `gemini-3.8-flash-lite-tts` (`4.5s` timeout guard with browser speech fallback). |
+/tts` | Generates WAV audio confirmation using `gemini-3.8-flash-lite-tts` (`4.5s` timeout guard with browser speech fallback). |
 
 ---
 
@@ -91,26 +85,6 @@ Instead of navigating complex accounting software or typing on small keyboards, 
 1. **Install dependencies**
    ```bash
    npm install
-   ```
-
-2. **Configure environment variables**
-   Copy `.env.example` to `.env` and set your Gemini API key:
-   ```env
-   GEMINI_API_KEY="your_gemini_api_key"
-   ```
-
-3. **Start the development server** (runs Express + Vite on port `3000`)
-   ```bash
-   npm run dev
-   ```
-
-4. **Build and run for production**
-   ```bash
-   npm run build
-   npm start
-   ```
-
----
 
 ## Demo Walkthrough Tips
 
